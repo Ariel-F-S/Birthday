@@ -490,34 +490,6 @@
             display: block;
         }
 
-        /* Music Floating Pill */
-        .music-pill {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background: linear-gradient(135deg, #ff758f, #d63384);
-            color: white;
-            border: 3px solid white;
-            border-radius: 50px;
-            padding: 10px 18px;
-            font-weight: 700;
-            font-size: 0.85rem;
-            box-shadow: 0 8px 24px rgba(214, 51, 132, 0.4);
-            cursor: pointer;
-            z-index: 1000;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .spin-icon {
-            animation: spinDisc 3.5s linear infinite;
-        }
-
-        @keyframes spinDisc {
-            100% { transform: rotate(360deg); }
-        }
-
         .floating-item {
             position: fixed;
             color: #ff5c8a;
@@ -533,17 +505,6 @@
     </style>
 </head>
 <body>
-
-    <!-- Background Audio -->
-    <audio id="bg-music" loop>
-        <source src="{{ asset('music/birthday.mp3') }}" type="audio/mpeg">
-    </audio>
-
-    <!-- Floating Music Button -->
-    <button id="music-toggle" class="music-pill" type="button">
-        <i id="music-icon" class="fas fa-compact-disc"></i>
-        <span id="music-label">Play Music</span>
-    </button>
 
     <!-- 1. PASSCODE LOCK SCREEN (PIN: 1012) -->
     <div id="opening-screen" class="fullscreen-overlay">
@@ -761,13 +722,6 @@
             const quizOptions = document.getElementById('quiz-options');
             const quizFeedback = document.getElementById('quiz-feedback');
 
-            // Audio Elements
-            const bgMusic = document.getElementById('bg-music');
-            const musicToggle = document.getElementById('music-toggle');
-            const musicIcon = document.getElementById('music-icon');
-            const musicLabel = document.getElementById('music-label');
-            let isPlaying = false;
-
             function updateDots() {
                 dots.forEach((dot, idx) => {
                     dot.classList.toggle('filled', idx < enteredPin.length);
@@ -787,7 +741,6 @@
             function checkPin() {
                 if (enteredPin === CORRECT_PIN) {
                     hidePinError();
-                    playMusic();
                     openingScreen.classList.add('hidden');
                     cakeScreen.classList.remove('hidden');
                 } else {
@@ -874,14 +827,6 @@
                 setInterval(createFloatingParticle, 650);
             }
 
-            function playMusic() {
-                bgMusic.play().then(() => {
-                    isPlaying = true;
-                    musicIcon.classList.add('spin-icon');
-                    musicLabel.textContent = 'Playing';
-                }).catch(() => {});
-            }
-
             numButtons.forEach(btn => {
                 btn.addEventListener('click', () => {
                     if (enteredPin.length < 4) {
@@ -928,17 +873,6 @@
                     });
                 }
             }
-
-            musicToggle.addEventListener('click', () => {
-                if (isPlaying) {
-                    bgMusic.pause();
-                    musicIcon.classList.remove('spin-icon');
-                    musicLabel.textContent = 'Paused';
-                } else {
-                    playMusic();
-                }
-                isPlaying = !isPlaying;
-            });
 
             const wishBtn = document.getElementById('wish-btn');
             if (wishBtn) wishBtn.addEventListener('click', launchPinkConfetti);
