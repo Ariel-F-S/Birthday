@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday {{ $recipient }}! 🎀</title>
-    
+    <title>Happy Birthday Armelle! 🎀</title>
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Bootstrap 5 CDN -->
@@ -509,9 +509,9 @@
     <!-- 1. PASSCODE LOCK SCREEN (PIN: 1012) -->
     <div id="opening-screen" class="fullscreen-overlay">
         <div class="passcode-box">
-            <img src="{{ asset('images/armelle.jpeg') }}" alt="{{ $recipient }}" class="lock-avatar" onerror="this.style.display='none'">
-            <div class="passcode-title">Hi, {{ $recipient }}! 🎀</div>
-            <div class="passcode-subtitle">Enter Passcode (Tanggal & Bulan Ultah)</div>
+            <img src="images/armelle.jpeg" alt="Armelle" class="lock-avatar" onerror="this.style.display='none'">
+            <div class="passcode-title">Hi, Armelle! 🎀</div>
+            <div class="passcode-subtitle">Enter Passcode (Tanggal &amp; Bulan Ultah)</div>
 
             <div id="pin-dots" class="pin-dots">
                 <span class="pin-dot"></span>
@@ -543,7 +543,7 @@
     <div id="cake-screen" class="fullscreen-overlay hidden">
         <div class="cake-box">
             <span class="quiz-badge">Make a Wish ✨</span>
-            <h4 class="fw-bold mt-3 mb-1" style="color: #d63384;">Happy 19th Birthday, {{ $recipient }}!</h4>
+            <h4 class="fw-bold mt-3 mb-1" style="color: #d63384;">Happy 19th Birthday, Armelle!</h4>
             <p id="cake-instruction" class="text-muted small mb-2">
                 Pejamkan mata, ucapkan harapanmu dalam hati, lalu tiup lilinnya!
             </p>
@@ -570,7 +570,7 @@
             </div>
 
             <button id="blow-candle-btn" type="button" class="btn-pink-glow mt-3">
-                <i class="fas fa-wind me-2"></i> Tiup Lilin & Make a Wish!
+                <i class="fas fa-wind me-2"></i> Tiup Lilin &amp; Make a Wish!
             </button>
         </div>
     </div>
@@ -595,16 +595,16 @@
 
     <!-- 4. MAIN CELEBRATION CONTENT -->
     <div class="main-wrapper">
-        
+
         <!-- Hero Card -->
         <div class="glass-card text-center">
-            <img src="{{ asset('images/armelle.jpeg') }}" alt="{{ $recipient }}" class="hero-profile mb-3">
+            <img src="images/armelle.jpeg" alt="Armelle" class="hero-profile mb-3">
             <div>
                 <span class="badge rounded-pill px-3 py-2 mb-2" style="background-color: #ffe4ec; color: #d63384;">
                     🎉 10 Desember • Level 19 Unlocked
                 </span>
             </div>
-            <h1 class="script-title mb-2">Happy Birthday, {{ $recipient }}!</h1>
+            <h1 class="script-title mb-2">Happy Birthday, Armelle!</h1>
             <p class="text-muted mb-0">Wishing you a day full of pink vibes, good laughs, and unforgettable moments ✨</p>
         </div>
 
@@ -615,7 +615,7 @@
             </h4>
             <div class="letter-paper mb-4">
                 <p id="typewriter-text" class="fs-5 lh-lg mb-0" style="min-height: 110px;"
-                   data-text="Selamat ulang tahun yang ke-19, {{ $recipient }}! Terima kasih udah jadi temen yang asik dan selalu bawa energi positif. Semoga di umur yang baru ini semua rencana dan target lo tercapai, dilancarin rezekinya, sehat selalu, dan makin banyak momen seru bareng. Ingattt kamu itu sedang berkembang, jangan merasa dirimu terus tertinggal yaaaaa, semangat calon Nurse......!!! Jangan lupa traktirannya ya! 🎂🎀✨">
+                   data-text="Selamat ulang tahun yang ke-19, Armelle! Terima kasih udah jadi temen yang asik dan selalu bawa energi positif. Semoga di umur yang baru ini semua rencana dan target lo tercapai, dilancarin rezekinya, sehat selalu, dan makin banyak momen seru bareng. Ingattt kamu itu sedang berkembang, jangan merasa dirimu terus tertinggal yaaaaa, semangat calon Nurse......!!! Jangan lupa traktirannya ya! 🎂🎀✨">
                 </p>
             </div>
             <div class="text-center">
@@ -633,19 +633,19 @@
             <div class="row g-4 px-2">
                 <div class="col-md-4 polaroid-col">
                     <div class="polaroid-card text-center">
-                        <img src="{{ asset('images/photo2.jpeg') }}" alt="Moment 1" class="polaroid-img mb-2">
+                        <img src="images/photo2.jpeg" alt="Moment 1" class="polaroid-img mb-2">
                         <small class="fw-bold text-muted">Moment #1 🌸<br> Moment kamu lagi ditempa di SMK dan lagi sibuk kegiatan organisasi</small>
                     </div>
                 </div>
                 <div class="col-md-4 polaroid-col">
                     <div class="polaroid-card text-center">
-                        <img src="{{ asset('images/photo1.jpeg') }}" alt="Moment 2" class="polaroid-img mb-2">
+                        <img src="images/photo1.jpeg" alt="Moment 2" class="polaroid-img mb-2">
                         <small class="fw-bold text-muted">Moment #2 🎀<br> Moment kamu mau melanjutkan ke jenjang berikutnya</small>
                     </div>
                 </div>
                 <div class="col-md-4 polaroid-col">
                     <div class="polaroid-card text-center">
-                        <img src="{{ asset('images/photo3.jpeg') }}" alt="Moment 3" class="polaroid-img mb-2">
+                        <img src="images/photo3.jpeg" alt="Moment 3" class="polaroid-img mb-2">
                         <small class="fw-bold text-muted">Moment #3 ✨ <br> Moment kamu udah nyaman dan berhasil memasuki dunia perkuliahan</small>
                     </div>
                 </div>
@@ -653,7 +653,7 @@
         </div>
 
         <footer class="text-center fw-semibold" style="color: #d63384;">
-            Cheers to 19, {{ $recipient }}! 🥂🎀
+            Cheers to 19, Armelle! 🥂🎀
         </footer>
     </div>
 
